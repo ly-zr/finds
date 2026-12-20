@@ -1,5 +1,12 @@
 [
  {
+  "asin": "B0HLCRP8VM",
+  "title": "Heavy Duty Cat Tree",
+  "section": "pets",
+  "benefit": "Cats destroying your furniture?",
+  "link": "https://www.amazon.com/dp/B0HLCRP8VM?tag=petcarfinds-20"
+ },
+ {
   "asin": "B0BYD5XB67",
   "title": "Handheld Car Vacuum & Air Duster",
   "section": "cars",
@@ -61,13 +68,6 @@
   "section": "pets",
   "benefit": "Dog won't stop barking?",
   "link": "https://www.amazon.com/dp/B0HTQFH9BY?tag=petcarfinds-20"
- },
- {
-  "asin": "B0HLCRP8VM",
-  "title": "Heavy Duty Cat Tree",
-  "section": "pets",
-  "benefit": "Cats destroying your furniture?",
-  "link": "https://www.amazon.com/dp/B0HLCRP8VM?tag=petcarfinds-20"
  },
  {
   "asin": "B0HPK5B9FN",
