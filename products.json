@@ -1,5 +1,19 @@
 [
  {
+  "asin": "B0HPK5B9FN",
+  "title": "Cat Flea Collar 5-Pack",
+  "section": "pets",
+  "benefit": "Cats hating messy treatments?",
+  "link": "https://www.amazon.com/dp/B0HPK5B9FN?tag=petcarfinds-20"
+ },
+ {
+  "asin": "B0B39BNHBM",
+  "title": "2-in-1 Ice Scraper and Snow Brush",
+  "section": "cars",
+  "benefit": "Frozen windshield again?",
+  "link": "https://www.amazon.com/dp/B0B39BNHBM?tag=carfinds1-20"
+ },
+ {
   "asin": "B0BYD5XB67",
   "title": "Handheld Car Vacuum & Air Duster",
   "section": "cars",
@@ -12,13 +26,6 @@
   "section": "cars",
   "benefit": "Hate scraping ice?",
   "link": "https://www.amazon.com/dp/B07K6YKZBK?tag=carfinds1-20"
- },
- {
-  "asin": "B0B39BNHBM",
-  "title": "2-in-1 Ice Scraper and Snow Brush",
-  "section": "cars",
-  "benefit": "Frozen windshield again?",
-  "link": "https://www.amazon.com/dp/B0B39BNHBM?tag=carfinds1-20"
  },
  {
   "asin": "B0HK7TZKR3",
@@ -68,13 +75,6 @@
   "section": "pets",
   "benefit": "Dog won't stop barking?",
   "link": "https://www.amazon.com/dp/B0HTQFH9BY?tag=petcarfinds-20"
- },
- {
-  "asin": "B0HPK5B9FN",
-  "title": "Cat Flea Collar 5-Pack",
-  "section": "pets",
-  "benefit": "Cats hating messy treatments?",
-  "link": "https://www.amazon.com/dp/B0HPK5B9FN?tag=petcarfinds-20"
  },
  {
   "asin": "B0HFC5TQ88",
